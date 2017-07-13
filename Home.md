@@ -14,4 +14,4 @@ The organization of the files within the Path should follow: _measurement path >
 
 Type the command _uiload_ on MatLab's Command Window, and use the menu to load the file _charinfo.mat_ of the characterization intended to analyze.
 
-Check the content of _charinfo.root_, it should contain: <'E:\Projetos Colaborativos\chav-amo-SOA-prbs\>_SOA\span\...'_. Update the path, up until the SOA folder, to the _measurement path_.
+Check the content of _charinfo.root_, it should contain: `'E:\Projetos Colaborativos\chav-amo-SOA-prbs\`_SOA\span\...'_. Update the path, up until the SOA folder, to the _measurement path_.
