@@ -9,3 +9,7 @@ The organization of the files within the Path should follow: _measurement path >
 *Absent within the _syncd_ characterizations;
 
 **absent within Steady characterization.
+
+## First Time Setup
+
+Type the command _uiload_ on MatLab's Command Window, and use the menu to load the file _charinfo.mat_ of the characterization intended to analyze.
