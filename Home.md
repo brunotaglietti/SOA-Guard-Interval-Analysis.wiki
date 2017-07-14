@@ -20,4 +20,4 @@ Now that `charinfo.root` is updated, use the command `uisave('charinfo')` to upd
 
 ## Running the Script
 
-Load the main script, the `SOA_GI_Analysis.m` file. If the function `char_config` is having troubles, set the variables manually. Example: `tech = 'pisic'; bits = 4; bias = 0.08; deg = 1.2;
+Load the main script, the `SOA_GI_Analysis.m` file. If the function `char_config` is having troubles, set the variables manually. Example: `tech = 'pisic'; bits = 4; bias = 0.08; deg = 1.2;`
