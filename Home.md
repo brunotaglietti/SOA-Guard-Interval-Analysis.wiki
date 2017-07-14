@@ -12,6 +12,12 @@ The organization of the files within the Path should follow: _measurement path >
 
 ## First Time Setup
 
-Type the command _uiload_ on MatLab's Command Window, and use the menu to load the file _charinfo.mat_ of the characterization intended to analyze.
+Type the command _uiload_ on MatLab's Command Window, and use the menu to load the file `charinfo.mat` of the characterization intended to analyze.
 
-Check the content of _charinfo.root_, it should contain: `'E:\Projetos Colaborativos\chav-amo-SOA-prbs\`_SOA\span\...'_. Update the path, up until the SOA folder, to the _measurement path_.
+Check the content of `charinfo.root`, it should contain: `'E:\Projetos Colaborativos\chav-amo-SOA-prbs\`_SOA\span\...'_. Update the path, up until the SOA folder, to the _measurement path_.
+
+Now that `charinfo.root` is updated, use the command `uisave('charinfo')` to update the file you loaded on the first instruction.
+
+## Running the Script
+
+Load the main script, the `SOA_GI_Analysis.m` file. If the function `char_config` is having troubles, set the variables manually. Example: `tech = 'pisic'; bits = 4; bias = 0.08; deg = 1.2;
