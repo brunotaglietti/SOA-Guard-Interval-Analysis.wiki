@@ -2,7 +2,7 @@ Welcome to the SOA-Guard-Interval-Analysis wiki!
 
 # Tutorial
 
-Download the measurement files through the link <https://drive.google.com/open?id=0B_U-KjtJXXiqLTlmTlRtVm1ORE0/>, and extract them onto the desired path, hereby called _measurement path_.
+Download the measurement files through the link <https://drive.google.com/open?id=0B_U-KjtJXXiqLTlmTlRtVm1ORE0>, and extract them onto the desired path, hereby called _measurement path_.
 
 The organization of the files within the Path should follow: _measurement path > SOA > span > Steady/Switched* > Switching technique** > Dados_.
 
