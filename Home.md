@@ -28,9 +28,6 @@ The file BERxGI compile the results from all the characterization. The structure
 
 `BERxGI{S,ib,T+1,ibits}`
 
-spans = {'SSMF', 'NZD_25', 'NZD_50', 'NZD_75',...
-    'NZD_25_DC', 'NZD_50_DC', 'NZD_75_DC'};
-
 The input `S` stands for span:
 
 1. 25 km of SSMF;
@@ -39,4 +36,22 @@ The input `S` stands for span:
 4. 75 km of NZD fiber;
 5. 25 km of NZD fiber with Dispersion Compensation Module;
 6. 50 km of NZD fiber with Dispersion Compensation Module;
-7. 75 km of NZD fiber with Dispersion Compensation Module;
+7. 75 km of NZD fiber with Dispersion Compensation Module.
+
+The `ib` input defines the polarization current:
+
+1. 80 mA;
+2. 100 mA;
+3. 120 mA.
+
+The `T+1` input defines the switching technique:
+
+1. Step;
+2. PISIC;
+3. MISIC.
+
+The `ibits` defines the duration of the pre-impulse, in the case of a complex switching technique:
+
+1. 160 ps (or 0 ps, in the step case);
+2. 320 ps;
+3. 640 ps.
