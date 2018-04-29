@@ -24,7 +24,7 @@ Load the main script, the `SOA_GI_Analysis.m` file. If the function `char_config
 
 ## Filters Results
 
-The file BERxGI compile the results from all the characterization. The structure follows:
+The file `BERxGI` compiles the results from all the characterization. The structure follows:
 
 `BERxGI{S,ib,T+1,ibits}`
 
