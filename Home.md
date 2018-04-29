@@ -21,3 +21,21 @@ Now that `charinfo.root` is updated, use the command `uisave('charinfo')` to upd
 ## Running the Script
 
 Load the main script, the `SOA_GI_Analysis.m` file. If the function `char_config` is having troubles (it has happened to have issues loading the uibuttons `UserData`, probably due to Matlab versions divergences), set the variables manually. Example: `tech = 'pisic'; bits = 4; bias = 0.08; deg = 1.2;`
+
+## Filters Results
+
+The file BERxGI compile the results from all the characterization. The structure follows:
+
+`BERxGI{S,ib,T+1,ibits}`
+
+spans = {'SSMF', 'NZD_25', 'NZD_50', 'NZD_75',...
+    'NZD_25_DC', 'NZD_50_DC', 'NZD_75_DC'};
+
+The input `S` stands for span:
+
+1. 25 km of SSMF;
+2. 25 km of NZD fiber;
+3. 50 km of NZD fiber;
+4. 75 km of NZD fiber;
+5. 25 km of NZD fiber with Dispersion Compensation Module;
+5. 25 km of NZD fiber with Dispersion Compensation Module;
