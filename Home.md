@@ -38,4 +38,5 @@ The input `S` stands for span:
 3. 50 km of NZD fiber;
 4. 75 km of NZD fiber;
 5. 25 km of NZD fiber with Dispersion Compensation Module;
-5. 25 km of NZD fiber with Dispersion Compensation Module;
+6. 50 km of NZD fiber with Dispersion Compensation Module;
+7. 75 km of NZD fiber with Dispersion Compensation Module;
