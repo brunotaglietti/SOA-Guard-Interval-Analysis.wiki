@@ -16,7 +16,7 @@ Type the command _uiload_ on MatLab's Command Window, and use the menu to load t
 
 Check the content of `charinfo.root`, it should contain: `'E:\Projetos Colaborativos\chav-amo-SOA-prbs\`_SOA\span\...'_. Update the path, up until the SOA folder, to the _measurement path_.
 
-Now that `charinfo.root` is updated, use the command `uisave('charinfo')` to update the file you loaded on the first instruction.
+Now that `charinfo.root` is updated use the command `uisave('charinfo')` to update the file you loaded on the first instruction.
 
 ## Running the Script
 
